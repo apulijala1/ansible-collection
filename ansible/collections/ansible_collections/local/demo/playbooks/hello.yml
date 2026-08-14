@@ -1,0 +1,7 @@
+---
+- name: Say Hello Playbook
+  hosts: ansible1
+  tasks: 
+  - name: Just say hello
+    debug: 
+      msg: "Jaya Gur Datta !!"
